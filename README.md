@@ -161,10 +161,6 @@ The findings highlight the significance of age, gender, and educational attainme
 
 The project serves as a practical application of data analysis methods to the study of social phenomena.
 
-## Author
-
-Portfolio project – Data Analyst.
-
 ## License and Data Usage
 
 The source data originates from the BKL (Human Capital Balance) survey. Before making any datasets publicly available, it is essential to verify the applicable license terms and data-sharing policies. The repository should contain only code and materials permitted for public release.
